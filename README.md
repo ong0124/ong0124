@@ -29,7 +29,7 @@ Friends call me **AH WANG/AH ONG**.
 | Project | Description | Tech |
 |---|---|---|
 | [**Pet Care App**](link-to-repo) | Android app for pet supplies, boarding and hospital services (final-year project) | Flutter, Dart, [backend] |
-| **Shuttle Booking Platform** *(private)* | Booking system with customer-facing flow, admin platform and LINE integration; I built and deployed it solo | Nuxt 3, Node.js, MySQL, Redis, AWS, Docker |
+| **Shuttle Booking Platform** *(private)* | Booking system with customer-facing flow, admin platform and LINE integration; I built and deployed it solo | Nuxt 3, Node.js, MySQL, Redis, AWS |
 
 ## Experience
 
