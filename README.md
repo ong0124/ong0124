@@ -3,8 +3,7 @@ Friends call me **AH WANG/AH ONG**.
 
 **Full-stack developer** building web and mobile products from backend to deployment.
 📍 Based in Malaysia 🇲🇾
-
-🌐 **[View my portfolio](https://ong0124.github.io/MyPortfolio/)** · [LinkedIn](https://www.linkedin.com/in/ltong-8741a7284) · [Email](mailto:l.t.ong0124@gmail.com)
+🔗 **[This is my portfolio](https://ong0124.github.io/MyPortfolio/)** 
 ---
 
 ## About
